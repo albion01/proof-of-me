@@ -1,5 +1,9 @@
 # ProofOfMe
 
+> **Status: Archived as a study artifact (2026-04-05).** The specification below cannot be implemented as written — see [POSTMORTEM.md](POSTMORTEM.md) for the full analysis of why, and what *is* solvable in this problem space. The design is preserved here because the reasoning may be useful to others working on private identity systems.
+
+---
+
 **Prove you're an adult. Prove you're human. Prove nothing else.**
 
 ProofOfMe is an open protocol for privacy-preserving identity verification. It answers two questions - "Is this person 18+?" and "Is this a real human?" - without collecting, storing, or transmitting any personal information.
